@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252190040051",
+    "project_id": "chat-app-316c0",
+    "storage_bucket": "chat-app-316c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252190040051:android:b5181bb8dc82fe14a5bc86",
+        "android_client_info": {
+          "package_name": "com.flutter.udemy.flutter_projects"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn_e-5FTsnIasXUztnl5fvmseQl1-MZLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
