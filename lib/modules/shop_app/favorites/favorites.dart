@@ -2,12 +2,10 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_projects/models/shop_models/shop_favourites_model.dart';
 
 import '../../../layout/shop_layouts/cubit/cubit.dart';
 import '../../../layout/shop_layouts/cubit/states.dart';
 import '../../../shared/components/components.dart';
-import '../../../shared/styles/color.dart';
 
 class Favorites extends StatelessWidget {
   const Favorites({super.key});

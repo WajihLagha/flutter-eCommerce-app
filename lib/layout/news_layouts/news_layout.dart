@@ -6,6 +6,7 @@ import 'package:flutter_projects/layout/news_layouts/cubit/news_cubit.dart';
 import 'package:flutter_projects/layout/news_layouts/cubit/news_states.dart';
 import 'package:flutter_projects/shared/components/components.dart';
 import 'package:flutter_projects/shared/mainCubit/cubit.dart';
+import 'package:icon_broken/icon_broken.dart';
 
 import '../../modules/news_app/search_screen/search_screen.dart';
 
@@ -29,7 +30,7 @@ class NewsLayout extends StatelessWidget {
                       navigateTo(context, SearchScreen());
                     },
                     icon: Icon(
-                      Icons.search,
+                      IconBroken.Search,
                     )
                 ),
                 IconButton(
@@ -37,14 +38,14 @@ class NewsLayout extends StatelessWidget {
 
                     },
                     icon: Icon(
-                      Icons.settings,
+                      IconBroken.Setting,
                     )),
                 IconButton(
                     onPressed: (){
                       MainCubit.get(context).changeTheme();
                     },
                     icon: Icon(
-                      Icons.brightness_3_outlined,
+                      MainCubit.get(context).isLight ? Icons.brightness_2_outlined : Icons.brightness_low,
                     )),
               ],
             ),

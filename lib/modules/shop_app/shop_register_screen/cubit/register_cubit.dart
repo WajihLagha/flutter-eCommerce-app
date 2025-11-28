@@ -2,7 +2,6 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_projects/models/shop_models/shop_login_model.dart';
 import 'package:flutter_projects/shared/network/remote/dio_helper.dart';
 
-import '../../../../shared/network/remote/end_points.dart';
 import 'register_states.dart';
 
 class ShopRegisterCubit extends Cubit<ShopRegisterStates>{

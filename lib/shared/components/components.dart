@@ -386,7 +386,7 @@ Color chooseToastColor(ToastStates state){
 
 Widget listeProductBuilder(context, Product model) {
   bool boolfav = ShopCubit.get(context).mapFavourites[model.id] ?? false;
-  return Container(
+  return SizedBox(
     height: 150,
     child: Row(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -480,7 +480,7 @@ Widget listeProductBuilder(context, Product model) {
 
 Widget listeSearchProductBuilder(context, ProductSearch model ) {
   bool boolfav = model.inFavorites;
-  return Container(
+  return SizedBox(
     height: 150,
     child: Row(
       crossAxisAlignment: CrossAxisAlignment.start,

@@ -7,7 +7,7 @@ class DioHealper {
   static inti() {
     dio = Dio(
       BaseOptions(
-        baseUrl: "https://student.valuxapps.com/api/",
+        baseUrl: "https://newsapi.org/",
         receiveDataWhenStatusError: false,
       ),
     );

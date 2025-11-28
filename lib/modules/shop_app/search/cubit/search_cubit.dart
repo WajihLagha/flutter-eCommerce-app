@@ -1,4 +1,3 @@
-import 'package:bloc/bloc.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_projects/models/shop_models/shop_search_model.dart';
 import 'package:flutter_projects/modules/shop_app/search/cubit/search_states.dart';

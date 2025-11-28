@@ -4,11 +4,11 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        // Use Android Gradle Plugin version 7.3.1 (to avoid conflicts with Flutter)
-        classpath 'com.android.tools.build:gradle:8.9.1'
+        // Latest stable AGP (compatible with Flutter 3.38+)
+        classpath 'com.android.tools.build:gradle:8.13'
 
-        // Kotlin Gradle Plugin version 1.8.10 (Flutter requires this or higher)
-        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.8.10"
+        // Stable Kotlin Gradle Plugin (compatible with Flutter)
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:2.0.20"
     }
 }
 

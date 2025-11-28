@@ -14,6 +14,8 @@ class Settings extends StatelessWidget {
   var phoneController = TextEditingController();
   var formkey = GlobalKey<FormState>();
 
+  Settings({super.key});
+
   @override
   Widget build(BuildContext context) {
     return BlocConsumer<ShopCubit, ShopStates>(

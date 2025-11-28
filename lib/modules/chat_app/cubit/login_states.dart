@@ -1,4 +1,3 @@
-import 'package:flutter_projects/models/shop_models/shop_login_model.dart';
 
 abstract class ChatLoginStates{}
 

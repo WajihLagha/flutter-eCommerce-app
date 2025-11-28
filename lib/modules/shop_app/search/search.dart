@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_projects/layout/shop_layouts/cubit/cubit.dart';
-import 'package:flutter_projects/models/shop_models/shop_favourites_model.dart';
 import 'package:flutter_projects/modules/shop_app/search/cubit/search_cubit.dart';
 import 'package:flutter_projects/shared/components/components.dart';
 

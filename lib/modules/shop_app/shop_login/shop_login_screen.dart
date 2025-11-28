@@ -28,7 +28,7 @@ class ShopLoginScreen extends StatelessWidget {
         listener: (context, state) {
           if (state is ShopLoginSuccessState) {
             if (state.loginModel.status) {
-              token = state.loginModel.data?.token;
+              token = state.loginModel.data.token;
 
               if (token != null) {
                 CacheHealper.putData(key: "token", data: token).then((value) {

@@ -28,7 +28,7 @@ if (flutterVersionName == null) {
 
 android {
     namespace = "com.flutter.udemy.flutter_projects"
-    compileSdk = 34   // Ensure this is compatible with your AGP and Flutter version
+    compileSdk = 35  // Updated to Android 15 (API 35)
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_1_8
@@ -37,8 +37,8 @@ android {
 
     defaultConfig {
         applicationId = "com.flutter.udemy.flutter_projects"
-        minSdk = 21  // Set a reasonable minimum SDK version
-        targetSdk = 33  // Keep it the same as compileSdk
+        minSdk = 21  // Reasonable minimum for Flutter
+        targetSdk = 35  // Match compileSdk for best compatibility
         versionCode = flutterVersionCode.toInteger()
         versionName = flutterVersionName
     }

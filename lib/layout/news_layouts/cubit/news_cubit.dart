@@ -3,12 +3,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_projects/layout/news_layouts/cubit/news_states.dart';
+import 'package:icon_broken/icon_broken.dart';
 
 
 import '../../../modules/news_app/business_screen/business_screen.dart';
 import '../../../modules/news_app/science_screen/science_screen.dart';
 import '../../../modules/news_app/sports_screen/sports_screen.dart';
 import '../../../shared/network/remote/dio_helper.dart';
+import '../../../shared/network/remote/end_points.dart';
 
 class NewsCubit extends Cubit<NewsStates>{
 
@@ -21,19 +23,19 @@ class NewsCubit extends Cubit<NewsStates>{
   List<BottomNavigationBarItem> buttomList = [
     BottomNavigationBarItem(
         icon: Icon(
-          Icons.business_center_outlined,
+          /*Icons.business_center_outlined*/IconBroken.Work,
         ),
       label: "Business",
     ),
     BottomNavigationBarItem(
         icon: Icon(
-          Icons.sports_soccer,
+          IconBroken.Game,
         ),
       label: "Sports",
     ),
     BottomNavigationBarItem(
         icon: Icon(
-          Icons.laptop_mac_outlined,
+          IconBroken.Activity,
         ),
       label: "Technology",
     ),
@@ -66,7 +68,7 @@ class NewsCubit extends Cubit<NewsStates>{
         query: {
           "country" : "us",
           "category" : "business",
-          "apiKey" : "ffa77e76a2404a1d9951bd4410891f52"
+          "apiKey" : newsKey
         },
       ).then((value){
         businessNews = value.data["articles"];
@@ -90,7 +92,7 @@ class NewsCubit extends Cubit<NewsStates>{
         query: {
           "country" : "us",
           "category" : "sports",
-          "apiKey" : "ffa77e76a2404a1d9951bd4410891f52"
+          "apiKey" : newsKey
         },
       ).then((value){
         sportsNews = value.data["articles"];
@@ -116,7 +118,7 @@ class NewsCubit extends Cubit<NewsStates>{
         query: {
           "country" : "us",
           "category" : "technology",
-          "apiKey" : "ffa77e76a2404a1d9951bd4410891f52"
+          "apiKey" : newsKey
         },
       ).then((value){
         scienceNews = value.data["articles"];

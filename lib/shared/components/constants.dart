@@ -162,12 +162,12 @@ class _ProfileSetupScreenState extends State<ProfileSetupScreen> {
               onPressed: () {
                 // Save action here
               },
-              child: const Text('Save Profile'),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Color(0xFF009438),
                 foregroundColor: Colors.white,
                 minimumSize: const Size.fromHeight(50),
               ),
+              child: const Text('Save Profile'),
             ),
             const SizedBox(height: 16),
 
